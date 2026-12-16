@@ -1,19 +1,17 @@
 {
   "username": "zhwnlabs",
   "totalStars": 0,
-  "totalCommits": 128,
+  "totalCommits": 889,
   "publicRepos": 13,
   "languages": {
-    "JavaScript": 116684,
-    "CSS": 37905,
-    "HTML": 88112,
+    "JavaScript": 124476,
+    "CSS": 56838,
+    "HTML": 121063,
     "Python": 13438,
-    "TypeScript": 16730,
+    "TypeScript": 251997,
     "Java": 1301,
-    "Shell": 22183,
-    "PHP": 10855,
-    "message": "0API rate limit exceeded for 3.42.157.129. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.129. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.129. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.129. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.129. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.129. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)",
-    "documentation_url": "0https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting"
+    "Shell": 23278,
+    "PHP": 10855
   },
-  "updated": "2026-12-15T18:58:44.492Z"
+  "updated": "2026-12-16T11:24:14.743Z"
 }
