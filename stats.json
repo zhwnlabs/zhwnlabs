@@ -1,15 +1,17 @@
 {
   "username": "zhwnlabs",
   "totalStars": 0,
-  "totalCommits": 15,
+  "totalCommits": 893,
   "publicRepos": 13,
   "languages": {
-    "JavaScript": 101314,
-    "CSS": 29353,
-    "HTML": 24059,
-    "Python": 12496,
-    "message": "0API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)API rate limit exceeded for 3.42.157.130. (But here's the good news: Authenticated requests get a higher rate limit. Check out the documentation for more details.)",
-    "documentation_url": "0https://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limitinghttps://docs.github.com/rest/overview/resources-in-the-rest-api#rate-limiting"
+    "JavaScript": 124476,
+    "CSS": 56838,
+    "HTML": 121063,
+    "Python": 13438,
+    "TypeScript": 251997,
+    "Java": 1301,
+    "Shell": 23278,
+    "PHP": 10855
   },
-  "updated": "2026-12-19T04:29:54.418Z"
+  "updated": "2026-12-20T04:14:47.227Z"
 }
