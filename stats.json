@@ -1,17 +1,8 @@
 {
   "username": "zhwnlabs",
   "totalStars": 0,
-  "totalCommits": 901,
-  "publicRepos": 13,
-  "languages": {
-    "JavaScript": 124476,
-    "CSS": 56838,
-    "HTML": 121063,
-    "Python": 13438,
-    "TypeScript": 251997,
-    "Java": 1301,
-    "Shell": 23278,
-    "PHP": 10855
-  },
-  "updated": "2026-12-28T05:26:30.644Z"
+  "totalCommits": 0,
+  "publicRepos": 0,
+  "languages": {},
+  "updated": "2026-12-29T06:29:15.379Z"
 }
